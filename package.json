@@ -1,0 +1,53 @@
+{
+  "name": "simpleexam",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch server.ts",
+    "build": "next build",
+    "start": "NODE_ENV=production && tsx server.ts"
+  },
+  "dependencies": {
+    "@dicebear/collection": "^9.2.4",
+    "@dicebear/core": "^9.2.4",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.5",
+    "@mui/material": "^7.3.5",
+    "@types/json-schema": "^7.0.15",
+    "face-api.js": "^0.20.0",
+    "file-saver": "^2.0.5",
+    "firebase": "^12.6.0",
+    "framer-motion": "^12.23.24",
+    "lucide-react": "^0.554.0",
+    "motion": "^12.23.24",
+    "nanoid": "^5.1.6",
+    "next": "16.0.4",
+    "notistack": "^3.0.2",
+    "qrcode.react": "^4.2.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "typeorm": "^0.3.28",
+    "ws": "^8.18.3",
+    "xlsx": "^0.18.5",
+    "y-indexeddb": "^9.0.12",
+    "y-protocols": "^1.0.7",
+    "y-websocket": "^3.0.0",
+    "yjs": "^13.6.27"
+  },
+  "devDependencies": {
+    "@types/file-saver": "^2.0.7",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/ws": "^8.18.1",
+    "baseline-browser-mapping": "^2.9.5",
+    "concurrently": "^9.2.1",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.4",
+    "sass": "^1.94.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5"
+  }
+}

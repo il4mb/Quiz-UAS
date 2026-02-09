@@ -1,0 +1,33 @@
+@font-face {
+    font-family: Figtree;
+    src: url("./fonts/Figtree.ttf") format("truetype");
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Figtree, Arial, Helvetica, sans-serif;
+}
+
+input:-internal-autofill-selected {
+    background-color: inherit !important;
+}
+
+.no-scrollbar {
+
+    /* For Webkit browsers (Chrome, Safari, Edge) */
+    &::-webkit-scrollbar {
+        display: none;
+        /* fully hides it */
+    }
+
+    /* For Firefox */
+    scrollbar-width: none;
+    /* hides scrollbar in Firefox */
+    -ms-overflow-style: none;
+    /* hides scrollbar in IE and Edge Legacy */
+}
